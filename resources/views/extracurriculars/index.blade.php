@@ -1,0 +1,1 @@
+<!-- extracurriculars/index.blade.php -->

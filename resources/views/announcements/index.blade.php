@@ -1,0 +1,1 @@
+<!-- announcements/index.blade.php -->

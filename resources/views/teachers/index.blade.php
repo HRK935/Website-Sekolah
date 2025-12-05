@@ -1,0 +1,1 @@
+<!-- teachers/index.blade.php -->

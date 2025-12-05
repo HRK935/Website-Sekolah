@@ -1,0 +1,1 @@
+<!-- students/index.blade.php -->

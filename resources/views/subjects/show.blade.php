@@ -1,0 +1,1 @@
+<!-- subjects/show.blade.php -->
